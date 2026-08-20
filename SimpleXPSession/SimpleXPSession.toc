@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: Simple XP Session Tracker
+## Notes: Tracks and saves XP/Hour sessions by zone.
+## Version: 1.1
+## SavedVariables: SimpleXPSavedHistory
+
+SimpleXPSession.lua
